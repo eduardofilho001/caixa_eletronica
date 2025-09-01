@@ -1,12 +1,27 @@
 {% extends 'layout.html' %}
 
-
 {% block title %}
     Nome do usuario
 {% endblock title %}
     
 
 {% block body %}
-    teste!
+    <fieldset>
+        <h3>Oque quer fazer?</h3>
+
+        <a href="{% url 'levantamento' %}"> <button>LEVANTAMENTO</button> </a> 
+
+        <a href="{% url 'consulta' %}"> <button>CONSULTA</button> </a>
+
+        <a href="{% url 'tranferencias' %}"> <button>TRANSFERÊNCIAS</button> </a>
+
+        <a href="{% url 'pagamentos' %}"> <button>PAGAMENTOS</button> </a> 
+
+        <a href="{% url 'outros' %}"> <button>OUTROS</button> </a> 
+
+        <a href="{% url 'index' %}"> <button>SAIR</button> </a>
+
+    </fieldset>
+
 {% endblock body %}
     

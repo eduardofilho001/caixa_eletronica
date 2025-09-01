@@ -1,0 +1,57 @@
+MENU PRINCIPAL
+│
+├── 1. LEVANTAMENTO DE DINHEIRO
+│     ├── Levantamento Rápido
+│     │     ├── 2 000 Kz
+│     │     ├── 5 000 Kz
+│     │     ├── 10 000 Kz
+│     │     ├── 20 000 Kz
+│     │     └── Outro Valor
+│     ├── Levantamento Personalizado (digitar valor)
+│     └── Levantamento com Cartão de Crédito (Visa)
+│
+├── 2. CONSULTA DE CONTA
+│     ├── Consulta de Saldo
+│     │     ├── Ver no Ecrã
+│     │     └── Imprimir em Talão
+│     └── Extrato de Movimentos
+│           ├── Últimas 5 Operações
+│           ├── Últimas 10 Operações
+│           └── Imprimir em Talão
+│
+├── 3. TRANSFERÊNCIAS
+│     ├── Para Conta Própria (mesmo titular, outra conta)
+│     ├── Para Conta de Terceiros
+│     │     ├── Mesmo Banco
+│     │     └── Outro Banco (Multicaixa)
+│     ├── Escolha do Montante
+│     │     ├── Valores Predefinidos
+│     │     └── Digitar Manualmente
+│     └── Comprovativo
+│           ├── Imprimir Talão
+│           └── Apenas no Ecrã
+│
+├── 4. PAGAMENTOS E RECARGAS
+│     ├── Telemóvel (Recargas)
+│     │     ├── Unitel
+│     │     ├── Africell
+│     │     └── Movicel
+│     ├── Televisão / Internet
+│     │     ├── ZAP
+│     │     ├── DStv / Multichoice
+│     │     └── TV Cabo
+│     ├── Água e Energia
+│     │     ├── ENDE (Energia)
+│     │     └── EPAL (Água)
+│     └── Outros Serviços
+│           ├── Taxas Escolares / Universidades
+│           ├── Seguros
+│           └── Serviços Adicionados pela EMIS
+│
+├── 5. OUTROS SERVIÇOS
+│     ├── Alteração de PIN
+│     ├── Consulta de IBAN / NIB
+│     ├── Adesão a Multicaixa Express (quando disponível)
+│     └── Informações sobre limites/avisos
+│
+└── 6. SAIR / TERMINAR OPERAÇÃO

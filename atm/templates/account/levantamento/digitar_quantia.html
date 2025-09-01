@@ -1,0 +1,23 @@
+{% extends 'layout.html' %}
+
+
+{% block title %}
+    
+{% endblock title %}
+
+{% block body %}
+    <fieldset>
+        <h3>Digite a quantia</h3>
+
+        <form action="{% url 'talao' %}">{% csrf_token %}
+            {{ quantia }}
+
+            <button type="submit-">Confirmar</button>
+
+        </form>
+
+        <a href="{% url 'levantamento' %}"> <button>VOLTAR</button> </a>
+
+    </fieldset>
+{% endblock body %}
+    

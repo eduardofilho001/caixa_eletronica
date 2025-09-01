@@ -1,0 +1,27 @@
+{% extends 'layout.html' %}
+
+{% block title %}
+    
+{% endblock title %}
+
+{% block body %}
+    <fieldset>
+        <h3>Selecione a Quantia</h3>
+
+        <form action="{% url 'talao' %}" method="post">{% csrf_token %}
+
+            <button type="submit">500</button>
+            <button type="submit">1000</button>
+            <button type="submit">2000</button>
+            <button type="submit">5000</button>
+            <button type="submit">10000</button>
+            <button type="submit">20000</button>
+            <button type="submit">50000</button>
+        
+        </form>
+
+        <a href="{% url 'digitar_quantia' %}"> <button>DIGITAR QUANTIA</button> </a>
+        <a href="{% url 'option_list_init' %}"> <button>VOLTAR</button> </a>
+    </fieldset>
+{% endblock body %}
+    
